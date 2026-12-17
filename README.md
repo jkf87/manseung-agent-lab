@@ -6,7 +6,8 @@
 
 ## 발표 자료
 
-- [발표 자료 열기 (PDF · 77쪽)](DRIVE_LINK)
+- [발표 자료 열기 (구글 드라이브 · PDF 77쪽)](https://drive.google.com/file/d/1kL-4wG0_FXSGrw07RypSSXxfLWd0aJvl/view)
+- 드라이브가 안 열리면: [이 저장소의 PDF](manseung-agent-deck.pdf)
 
 ## 실습 링크
 
