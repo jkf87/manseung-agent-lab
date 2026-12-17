@@ -4,6 +4,13 @@
 
 프롬프트 상자 오른쪽 위의 복사 단추를 누른 뒤 Antigravity 입력 칸에 붙여 넣으면 됩니다. Antigravity 2.0(Windows) 기준입니다.
 
+## 실습 페이지 (코난쌤 허브)
+
+같은 내용을 단계별 화면으로 볼 수 있습니다. 망에 따라 안 열릴 수 있어요. 안 열리면 이 페이지를 그대로 쓰면 됩니다.
+
+- [실습 페이지 열기 (github.io 주소)](https://jkf87.github.io/start/lab/#manseung-agent-1217)
+- [실습 페이지 열기 (conanssam.com 주소)](https://conanssam.com/start/lab/#manseung-agent-1217)
+
 ## 발표 자료
 
 - [발표 자료 열기 (구글 드라이브 · PDF 77쪽)](https://drive.google.com/file/d/1kL-4wG0_FXSGrw07RypSSXxfLWd0aJvl/view)
